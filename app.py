@@ -5,7 +5,8 @@ import pandas as pd
 app = Flask(__name__)
 
 # Load model
-model = joblib.load('production_model.pkl')
+# model = joblib.load('production_model.pkl')
+MODE_URL="https://drive.google.com/uc?id=1p5_C3YIYRnfGyJmOtkbsrtqwOatIQwDE"
 
 @app.route('/')
 def home():
